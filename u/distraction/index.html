@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Games · Comfort Corner</title><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Press+Start+2P&family=Noto+Color+Emoji&display=swap" rel="stylesheet"><link rel="stylesheet" href="comfort.css?v=9be0cf33fb"><link rel="stylesheet" href="games.css?v=a72ed529ad"><script src="sounds-content.js?v=aa6ab6486f"></script><script src="comfort.js?v=0e32ae2f51"></script><script defer src="music-routing.js?v=f7df852c59d6"></script><script defer src="background-music.js?v=9c413340a0b9"></script><script defer src="games-content.js?v=a0bc916fba"></script><script defer src="games.js?v=d3180682c4"></script><link rel="stylesheet" href="achievements.css?v=37f908f596e8"><script defer src="achievements-content.js?v=41e7945d1043"></script><script defer src="achievements.js?v=94ad0d098257"></script><script src="sound-trial.js?v=6a9c2ad9bd"></script></head><body class="games-page"><main class="window-frame games-menu" id="main-content"><h1 class="selection-title"><span class="heading-copy">SELECT A GAME</span><span class="selection-gamepad" aria-hidden="true">🎮</span></h1><div class="games-grid"><a class="game-card card-1" href="arcade/"><span class="game-icon" aria-hidden="true">🕹️</span><span class="game-name">TINY ARCADE</span></a><a class="game-card card-2" href="zoran/"><span class="game-icon" aria-hidden="true">🐈</span><span class="game-name">ZORAN PLAY TIME</span></a><a class="game-card card-3" href="time-machine/"><span class="game-icon" aria-hidden="true">🕰️</span><span class="game-name">VANESSA’S ROOM</span></a><a class="game-card card-4" href="capsule/"><span class="game-icon" aria-hidden="true">🎁</span><span class="game-name">CAPSULE MACHINE</span></a><a class="game-card card-5" href="one-more-message/"><span class="game-icon" aria-hidden="true">🌙</span><span class="game-name">ONE MORE MESSAGE</span></a><a class="game-card card-6" href="dress-up/"><span class="game-icon" aria-hidden="true">🎀</span><span class="game-name">DRESS-UP STUDIO</span></a></div><div class="menu-footer-actions"><button type="button" class="ella-btn achievements-open" data-achievements-open>🏆 ACHIEVEMENTS <span id="badge-count"></span></button></div><button class="secret-delivery" type="button" id="secret-delivery" hidden><img class="delivery-envelope-art" src="capsule-art/letter.png" alt="" width="48" height="40"><span>A SECRET DELIVERY…</span></button></main><dialog id="games-reward" class="reward-delivery-dialog" aria-labelledby="reward-letter-title"><button type="button" class="reward-letter-close" id="close-games-reward" aria-label="Close letter">×</button><div class="reward-letter-heading"><span class="reward-letter-seal" aria-hidden="true">V</span><p>A SECRET DELIVERY</p><h2 id="reward-letter-title"></h2><div class="reward-letter-rule" aria-hidden="true"></div></div><div class="reward-letter-prose" id="reward-letter-prose"></div></dialog><script>function preloadAssets() {
+            const imagesToPreload = [
+                'flower1.png', 'flower2.png', 'flower3.png', 'flower4.png',
+                'flower5.png', 'flower6.png', 'flower7.png', 'flower8.png',
+                'quizpic1.png', 'quizpic2.png', 'quizpic3.png', 'quizpic4.png', 'quizpic5.png', 
+                'quizpic6.png', 'quizpic7.png', 'quizpic8.png', 'quizpic9.png', 'quizpic10.png',
+                'quote1.png', 'quote2.png', 'quote3.png', 'quote4.png', 'quote5.png',
+                'quote6.png', 'quote7.png', 'quote8.png', 'quote9.png', 'quote10.png',
+                'quizcorrect.png', 'quizfinal.png',
+                'animal1.png', 'animal1-zoomed.png', 'animal2.png', 'animal2-zoomed.png',
+                'animal3.png', 'animal3-zoomed.png', 'animal4.png', 'animal4-zoomed.png',
+                'animal5.png', 'animal5-zoomed.png', 'animal6.png', 'animal6-zoomed.png',
+                'animal7.png', 'animal7-zoomed.png', 'animal8.png', 'animal8-zoomed.png',
+                'animal9.png', 'animal9-zoomed.png', 'animal10.png', 'animal10-zoomed.png',
+                'microwave.png', 'microwave-eat.png', 'treat.png'
+            ];
+            imagesToPreload.forEach(src => {
+                const img = new Image();
+                img.src = src;
+            });
+        }
+        window.addEventListener('DOMContentLoaded', preloadAssets);</script></body></html>
